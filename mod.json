@@ -1,0 +1,20 @@
+{
+	"geode": "6.1.0",
+	"gd": { "win": "2.2091" },
+	"id": "spaff.dusky-rewards",
+	"name": "Dusky Rewards",
+	"version": "v1.0.0",
+	"developer": "Spaff",
+	"description": "Shows and grants admin-set per-level rewards (orbs, diamonds, keys, shards, icons, colors...) on the end screen.",
+	"dependencies": [
+		{ "id": "arcticwoof.currency-reward-api", "version": ">=v1.0.0", "importance": "required" }
+	],
+	"settings": {
+		"url": {
+			"type": "string",
+			"name": "Rewards URL",
+			"default": "https://duskygdps.ps.fhgdps.com/getLevelRewards.php",
+			"description": "Endpoint returning rewards for a level (?levelID=N)."
+		}
+	}
+}
