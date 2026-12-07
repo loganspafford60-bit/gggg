@@ -6,9 +6,9 @@
 	"version": "v1.0.0",
 	"developer": "Spaff",
 	"description": "Shows and grants admin-set per-level rewards (orbs, diamonds, keys, shards, icons, colors...) on the end screen.",
-	"dependencies": [
-		{ "id": "arcticwoof.currency-reward-api", "version": ">=v1.0.0", "importance": "required" }
-	],
+	"dependencies": {
+		"arcticwoof.currency-reward-api": ">=v1.0.0"
+	},
 	"settings": {
 		"url": {
 			"type": "string",
